@@ -1,0 +1,20 @@
+2024/03/12-19:11:37.291182 7f6262ffd700 Recovering log #16
+2024/03/12-19:11:37.293165 7f6262ffd700 Delete type=3 #14
+2024/03/12-19:11:37.293202 7f6262ffd700 Delete type=0 #16
+2024/03/12-19:11:37.293233 7f6262ffd700 Delete type=2 #5
+2024/03/12-19:11:37.293622 7f6262ffd700 Delete type=3 #10
+2024/03/12-19:11:37.293668 7f6262ffd700 Delete type=3 #2
+2024/03/12-19:11:37.293701 7f6262ffd700 Delete type=0 #12
+2024/03/12-19:11:37.293723 7f6262ffd700 Delete type=0 #4
+2024/03/14-08:44:46.414117 7f5fe1147700 Level-0 table #22: started
+2024/03/14-08:44:46.435928 7f5fe1147700 Level-0 table #22: 1083481 bytes OK
+2024/03/14-08:44:46.437424 7f5fe1147700 Delete type=0 #20
+2024/03/14-08:44:46.469609 7f5fe1147700 Manual compaction at level-0 from '!folders!BJrl4yuYKODSxbrT' @ 72057594037927935 : 1 .. '!scenes.walls!cw81Z97lczRdxfAb.szrLySh0xy5mxA88' @ 0 : 0; will stop at (end)
+2024/03/14-08:44:46.518724 7f5fe1147700 Manual compaction at level-1 from '!folders!BJrl4yuYKODSxbrT' @ 72057594037927935 : 1 .. '!scenes.walls!cw81Z97lczRdxfAb.szrLySh0xy5mxA88' @ 0 : 0; will stop at '!scenes.walls!cw81Z97lczRdxfAb.szrLySh0xy5mxA88' @ 7553 : 1
+2024/03/14-08:44:46.518748 7f5fe1147700 Compacting 1@1 + 1@2 files
+2024/03/14-08:44:46.572348 7f5fe1147700 Generated table #23@1: 3595 keys, 2037436 bytes
+2024/03/14-08:44:46.572382 7f5fe1147700 Compacted 1@1 + 1@2 files => 2037436 bytes
+2024/03/14-08:44:46.573794 7f5fe1147700 compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/03/14-08:44:46.574050 7f5fe1147700 Delete type=2 #18
+2024/03/14-08:44:46.574506 7f5fe1147700 Delete type=2 #22
+2024/03/14-08:44:46.574954 7f5fe1147700 Manual compaction at level-1 from '!scenes.walls!cw81Z97lczRdxfAb.szrLySh0xy5mxA88' @ 7553 : 1 .. '!scenes.walls!cw81Z97lczRdxfAb.szrLySh0xy5mxA88' @ 0 : 0; will stop at (end)

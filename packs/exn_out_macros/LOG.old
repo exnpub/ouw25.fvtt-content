@@ -1,0 +1,15 @@
+2024/03/08-12:08:11.512370 7f6262ffd700 Recovering log #12
+2024/03/08-12:08:11.514605 7f6262ffd700 Delete type=3 #10
+2024/03/08-12:08:11.514673 7f6262ffd700 Delete type=0 #12
+2024/03/12-18:38:04.378865 7f5fe1147700 Level-0 table #17: started
+2024/03/12-18:38:04.380508 7f5fe1147700 Level-0 table #17: 38196 bytes OK
+2024/03/12-18:38:04.381397 7f5fe1147700 Delete type=0 #15
+2024/03/12-18:38:04.386301 7f5fe1147700 Manual compaction at level-0 from '!macros!06SfX3L5M5uJY0ll' @ 72057594037927935 : 1 .. '!macros!ZRPDH2394NpI1yKM' @ 0 : 0; will stop at (end)
+2024/03/12-18:38:04.388431 7f5fe1147700 Manual compaction at level-1 from '!macros!06SfX3L5M5uJY0ll' @ 72057594037927935 : 1 .. '!macros!ZRPDH2394NpI1yKM' @ 0 : 0; will stop at '!macros!ZRPDH2394NpI1yKM' @ 15 : 1
+2024/03/12-18:38:04.388442 7f5fe1147700 Compacting 1@1 + 1@2 files
+2024/03/12-18:38:04.389648 7f5fe1147700 Generated table #18@1: 4 keys, 15931 bytes
+2024/03/12-18:38:04.389671 7f5fe1147700 Compacted 1@1 + 1@2 files => 15931 bytes
+2024/03/12-18:38:04.390274 7f5fe1147700 compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/03/12-18:38:04.390357 7f5fe1147700 Delete type=2 #5
+2024/03/12-18:38:04.390424 7f5fe1147700 Delete type=2 #17
+2024/03/12-18:38:04.432868 7f5fe1147700 Manual compaction at level-1 from '!macros!ZRPDH2394NpI1yKM' @ 15 : 1 .. '!macros!ZRPDH2394NpI1yKM' @ 0 : 0; will stop at (end)

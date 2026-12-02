@@ -1,0 +1,15 @@
+2024/03/08-12:08:11.516720 7f6280eb9700 Recovering log #12
+2024/03/08-12:08:11.519010 7f6280eb9700 Delete type=3 #10
+2024/03/08-12:08:11.519069 7f6280eb9700 Delete type=0 #12
+2024/03/12-18:38:04.386321 7f5fe1147700 Level-0 table #17: started
+2024/03/12-18:38:04.387155 7f5fe1147700 Level-0 table #17: 2102 bytes OK
+2024/03/12-18:38:04.388176 7f5fe1147700 Delete type=0 #15
+2024/03/12-18:38:04.390493 7f5fe1147700 Manual compaction at level-0 from '!folders!LFMGwAWNWgT3nPMK' @ 72057594037927935 : 1 .. '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 0 : 0; will stop at (end)
+2024/03/12-18:38:04.432902 7f5fe1147700 Manual compaction at level-1 from '!folders!LFMGwAWNWgT3nPMK' @ 72057594037927935 : 1 .. '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 0 : 0; will stop at '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 19 : 1
+2024/03/12-18:38:04.432912 7f5fe1147700 Compacting 1@1 + 1@2 files
+2024/03/12-18:38:04.434129 7f5fe1147700 Generated table #18@1: 11 keys, 1747 bytes
+2024/03/12-18:38:04.434150 7f5fe1147700 Compacted 1@1 + 1@2 files => 1747 bytes
+2024/03/12-18:38:04.434805 7f5fe1147700 compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/03/12-18:38:04.434874 7f5fe1147700 Delete type=2 #5
+2024/03/12-18:38:04.434956 7f5fe1147700 Delete type=2 #17
+2024/03/12-18:38:04.436544 7f5fe1147700 Manual compaction at level-1 from '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 19 : 1 .. '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 0 : 0; will stop at (end)

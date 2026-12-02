@@ -1,0 +1,226 @@
+{
+  "id": "exn_out",
+  "title": "Укрытое Море",
+  "version": "0.5.0",
+  "compatibility": {
+    "minimum": "11",
+    "verified": "11"
+  },
+  "media": [
+    {
+      "type": "setup",
+      "url": "modules/exn_out/assets/landing/cat_cover.png",
+      "thumbnail": "modules/exn_out/assets/landing/cat_cover.png",
+      "loop": false,
+      "flags": {}
+    }
+  ],
+  "manifest": "https://archive.exnihilum.info/on_ulerior_tides/foundry/module.json",
+  "download": "https://archive.exnihilum.info/on_ulerior_tides/foundry/exn_out.zip",
+  "bugs": "rudiscord.exnihilum.info",
+  "relationships": {
+    "requires": [
+      {
+        "id": "_chatcommands",
+        "type": "module",
+        "manifest": "https://gitlab.com/woodentavern/foundryvtt-chat-command-lib/-/raw/master/src/module.json",
+        "compatibility": {}
+      },
+      {
+        "id": "monks-active-tiles",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "tagger",
+        "type": "module",
+        "compatibility": {}
+      }
+    ],
+    "systems": [
+      {
+        "id": "custom-system-builder",
+        "type": "system",
+        "compatibility": {}
+      }
+    ],
+    "recommends": [
+      {
+        "id": "dice-calculator",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "gdoc-journals",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "chat-portrait",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "drag-ruler",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "hourglass",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "packFolders": [
+    {
+      "name": "Ex Nihilum Publishing",
+      "sorting": "m",
+      "color": "#2B3856",
+      "folders": [
+        {
+          "name": "Укрытое море",
+          "sorting": "m",
+          "color": "#5f51c9",
+          "packs": [
+            "exn_out"
+          ],
+          "folders": [
+            {
+              "name": "Компендиумы",
+              "sorting": "m",
+              "color": "#5f51c9",
+              "packs": ["exn_out_journals",
+              "exn_out_actors",
+              "exn_out_cards",
+              "exn_out_macros",
+              "exn_out_playlists",
+              "exn_out_tables",
+              "exn_out_scenes"],
+              "folders": []
+            }
+          ]
+        }
+      ],
+      "packs": []
+    }
+  ],
+  "packs": [
+    {
+      "name": "exn_out",
+      "label": "УкМ FVTT-пак",
+      "path": "packs/exn_out",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Adventure",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_journals",
+      "label": "УкМ Справочники",
+      "path": "packs/exn_out_journals",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "JournalEntry",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_actors",
+      "label": "УкМ Персонажи и маркеры",
+      "path": "packs/exn_out_actors",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Actor",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_cards",
+      "label": "УкМ Карты и токены",
+      "path": "packs/exn_out_cards",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Cards",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_macros",
+      "label": "УкМ Скрипты",
+      "path": "packs/exn_out_macros",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Macro",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_playlists",
+      "label": "УкМ Саундтреки",
+      "path": "packs/exn_out_playlists",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Playlist",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_tables",
+      "label": "УкМ Генераторы",
+      "path": "packs/exn_out_tables",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "RollTable",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "exn_out_scenes",
+      "label": "УкМ Сцены",
+      "path": "packs/exn_out_scenes",
+      "banner": "modules/exn_out/assets/landing/compendium.png",
+      "type": "Scene",
+      "system": "custom-system-builder",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "authors": [
+    {
+      "name": "Ex Nihilum",
+      "email": "mb@exnihilum.info",
+      "url": "http://exnihilum.info"
+    },
+    {
+      "name": "Kikimor_rec - Foundry VTT Adaptation",
+      "email": "mr.stepan.kulikov@gmail.com",
+      "url": "https://boosty.to/kikimor_rec",
+      "discord": "kikimor"
+    },
+    {
+      "name": "Xeonis - программирование",
+      "email": "om.nom.nomm110@gmail.com",
+      "discord": "xeonis"
+    }
+  ],
+  "description": "Альфа-версия пакета инструментов и материалов для настольной ролевой игры  про морские путешествия и авантюрную торговлю \"Укрытое море\" от exnihilum.info Все тексты лицензированы под Public Domain. Все иллюстрации принадлежат и использованы с разрешения (а чего б не разрешить?) Ex Nihilum Publishing.\nОбратная связь приветствуется.  Уведомления про обновления, исправления и другие новости проекта см. в http://rudiscord.exnihilum.info",
+  "url": "https://exnihilum.info"
+}

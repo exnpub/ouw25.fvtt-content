@@ -1,0 +1,13 @@
+2024/03/12-19:11:37.274791 7f6262ffd700 Recovering log #16
+2024/03/12-19:11:37.277094 7f6262ffd700 Delete type=3 #14
+2024/03/12-19:11:37.277140 7f6262ffd700 Delete type=0 #16
+2024/03/12-19:11:37.277172 7f6262ffd700 Delete type=2 #5
+2024/03/12-19:11:37.277212 7f6262ffd700 Delete type=3 #10
+2024/03/12-19:11:37.277268 7f6262ffd700 Delete type=3 #2
+2024/03/12-19:11:37.277312 7f6262ffd700 Delete type=0 #12
+2024/03/12-19:11:37.277340 7f6262ffd700 Delete type=0 #4
+2024/03/14-08:44:46.371575 7f5fe1147700 Level-0 table #22: started
+2024/03/14-08:44:46.371723 7f5fe1147700 Level-0 table #22: 0 bytes OK
+2024/03/14-08:44:46.372797 7f5fe1147700 Delete type=0 #20
+2024/03/14-08:44:46.411504 7f5fe1147700 Manual compaction at level-0 from '!folders!LFMGwAWNWgT3nPMK' @ 72057594037927935 : 1 .. '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 0 : 0; will stop at (end)
+2024/03/14-08:44:46.413858 7f5fe1147700 Manual compaction at level-1 from '!folders!LFMGwAWNWgT3nPMK' @ 72057594037927935 : 1 .. '!playlists.sounds!kPUmQwTRjNphykhq.pyq0Z3ZHwMv4GqWl' @ 0 : 0; will stop at (end)

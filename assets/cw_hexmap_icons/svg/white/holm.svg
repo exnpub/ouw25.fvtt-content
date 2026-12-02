@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="25mm"
+   height="25mm"
+   viewBox="0 0 25 25"
+   version="1.1"
+   id="svg10129"
+   sodipodi:docname="holm.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview18021"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.38306405"
+     inkscape:cx="-488.16902"
+     inkscape:cy="-109.64224"
+     inkscape:window-width="1920"
+     inkscape:window-height="1035"
+     inkscape:window-x="1920"
+     inkscape:window-y="42"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg10129" />
+  <defs
+     id="defs10126" />
+  <g
+     transform="matrix(0.26458333,0,0,0.26458333,-6.6053743,-8.46553)"
+     id="g9991"
+     style="display:inline;stroke:none;enable-background:new">
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1.18972"
+       d="m 73.787669,48.832 a 30.00075,30.00075 0 0 0 -8.912028,0.99789 30.00075,30.00075 0 0 0 -21.2132,36.74258 30.00075,30.00075 0 0 0 36.742578,21.21322 A 30.00075,30.00075 0 0 0 101.61822,71.04311 30.00075,30.00075 0 0 0 73.787669,48.832 Z m -2.25329,9.79496 c 1.71624,10.63972 1.41744,22.62653 6.46558,31.04496 5.21029,0.38054 6.27016,-0.6788 14.20038,-3.84902 -4.96426,6.72535 -11.40201,11.84441 -21.90759,13.16572 -5.486568,-4.10709 -11.244308,-7.1848 -14.439508,-14.02564 5.18178,1.71518 9.18836,3.06804 12.825428,3.89497 1.27395,-9.25172 2.85571,-30.23099 2.85571,-30.23099 z"
+       id="path9987" />
+    <circle
+       r="47.377182"
+       cy="79.239799"
+       cx="72.20929"
+       id="circle9989"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:1.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:6, 6;stroke-dashoffset:0;stroke-opacity:1;paint-order:stroke fill markers" />
+  </g>
+</svg>
